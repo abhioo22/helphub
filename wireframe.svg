@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#f7f7f7"/>
+  <g fill="none" stroke="#333" stroke-width="2">
+    <rect x="40" y="30" width="1120" height="60" rx="4"/><rect x="60" y="48" width="150" height="24"/><rect x="790" y="48" width="330" height="24"/>
+    <rect x="40" y="110" width="1120" height="210" rx="4"/><rect x="70" y="145" width="500" height="38"/><rect x="70" y="200" width="410" height="52"/><rect x="70" y="270" width="150" height="28"/><rect x="700" y="130" width="400" height="170"/>
+    <rect x="40" y="340" width="1120" height="55"/><rect x="40" y="420" width="1120" height="45"/><rect x="60" y="430" width="500" height="25"/><rect x="590" y="430" width="230" height="25"/><rect x="840" y="430" width="230" height="25"/>
+    <rect x="40" y="490" width="350" height="230" rx="5"/><rect x="425" y="490" width="350" height="230" rx="5"/><rect x="810" y="490" width="350" height="230" rx="5"/>
+  </g>
+  <g font-family="Arial" fill="#333"><text x="60" y="25">HelpHub low-fidelity desktop wireframe</text><text x="79" y="66">LOGO</text><text x="830" y="66">NAVIGATION / SAVED</text><text x="75" y="175">HERO HEADLINE</text><text x="75" y="230">INTRODUCTION</text><text x="740" y="220">HERO ART</text><text x="490" y="374">IMPACT NUMBERS</text><text x="75" y="448">SEARCH</text><text x="640" y="448">CATEGORY</text><text x="900" y="448">URGENCY</text><text x="170" y="610">CAUSE CARD</text><text x="555" y="610">CAUSE CARD</text><text x="940" y="610">CAUSE CARD</text></g>
+</svg>

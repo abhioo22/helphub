@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HelpHub connects people with active community causes.">
+  <title>HelpHub | Help Where It Matters</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home" aria-label="HelpHub home"><span>H</span> HelpHub</a>
+    <nav aria-label="Main navigation">
+      <a href="#causes">Causes</a>
+      <a href="#how-it-works">How It Works</a>
+      <button id="savedButton" class="saved-button">Saved <span id="savedCount">0</span></button>
+      <button id="themeButton" class="icon-button" aria-label="Switch colour theme">☾</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Small actions. Real change.</p>
+        <h1>Find a cause.<br><em>Make a difference.</em></h1>
+        <p>Discover trusted community needs and choose how you want to help—donate, volunteer, or simply spread the word.</p>
+        <a class="primary-button" href="#causes">Explore active causes ↓</a>
+      </div>
+      <div class="hero-art" aria-label="Illustration of community support">
+        <div class="sun"></div>
+        <div class="heart">♥</div>
+        <div class="person person-one">●<span></span></div>
+        <div class="person person-two">●<span></span></div>
+        <div class="hill"></div>
+      </div>
+    </section>
+
+    <section class="impact-strip" aria-label="HelpHub impact">
+      <div><strong>12</strong><span>Active causes</span></div>
+      <div><strong>5</strong><span>Communities</span></div>
+      <div><strong>847</strong><span>People helping</span></div>
+    </section>
+
+    <section id="causes" class="causes-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">Needs near you</p><h2>Active causes</h2></div>
+        <p>Every cause is an opportunity to show up for someone.</p>
+      </div>
+
+      <div class="controls">
+        <label class="search-box">⌕<input id="searchInput" type="search" placeholder="Search causes or locations..." aria-label="Search causes"></label>
+        <select id="categoryFilter" aria-label="Filter by category">
+          <option value="All">All categories</option>
+          <option value="Food">Food</option><option value="Health">Health</option>
+          <option value="Shelter">Shelter</option><option value="Education">Education</option>
+          <option value="Emergency">Emergency</option>
+        </select>
+        <select id="urgencyFilter" aria-label="Filter by urgency">
+          <option value="All">All urgency</option>
+          <option value="High">High urgency</option><option value="Medium">Medium urgency</option>
+          <option value="Low">Low urgency</option>
+        </select>
+      </div>
+
+      <p id="resultsText" class="results-text"></p>
+      <div id="causeGrid" class="cause-grid"></div>
+      <div id="emptyState" class="empty-state" hidden>
+        <span>♡</span><h3>No causes found</h3><p>Try a different search or filter.</p>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="how-section">
+      <p class="eyebrow">Choose your way</p><h2>Helping is easier than you think.</h2>
+      <div class="help-options">
+        <article><span>01</span><div class="option-icon">$</div><h3>Donate</h3><p>Give any amount toward a cause's goal.</p></article>
+        <article><span>02</span><div class="option-icon">♧</div><h3>Volunteer</h3><p>Offer your time and skills in your community.</p></article>
+        <article><span>03</span><div class="option-icon">↗</div><h3>Share</h3><p>Help a cause reach more caring people.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="logo" href="#home"><span>H</span> HelpHub</a><p>Connecting good people with real needs.</p><p>© 2026 HelpHub</p></footer>
+
+  <div id="modal" class="modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button id="closeModal" class="close-button" aria-label="Close details">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+  <div id="toast" class="toast" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
